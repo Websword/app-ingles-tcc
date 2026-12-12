@@ -2,8 +2,7 @@
 
 Protótipo de aplicativo para o ensino de língua inglesa, inspirado em plataformas como o Duolingo. Foi desenvolvido como relatório técnico do Trabalho de Conclusão de Curso (TCC) em Ciência de Dados.
 
-**Autor:** [seu nome]
-**Instituição:** [nome da instituição]
+**Autor:** Artur
 **Ano:** 2026
 
 ## Funcionalidades
