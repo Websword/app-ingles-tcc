@@ -197,7 +197,7 @@ class Fala_Transcrever(Screen):
 
         try:
             sf.write(
-                "transcrever/audio.wav",
+                "audio/audio.wav",
                 audio,
                 self.taxa,
                 subtype="PCM_16"
@@ -225,9 +225,10 @@ class Fala_Transcrever(Screen):
 
     def transcrever(self):
 
-        model = Model("transcrever/vosk-model-small-en-us-0.15")
+        model = Model("vosk-model-small-en-us-0.15")
 
-        audio = wave.open("transcrever/audio.wav", "rb")
+        audio = wave.open("audio"
+        "/audio.wav", "rb")
 
         recognizer = KaldiRecognizer(
             model,
