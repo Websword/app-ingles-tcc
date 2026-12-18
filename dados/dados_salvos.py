@@ -4,45 +4,16 @@ sequencia_questão = ['quiz', 'falar', 'organizar', 'quiz', 'falar']
 
 frutas = [
     ["apple", "maçã"],
-    ["pear", "pera"],
     ["banana", "banana"],
     ["orange", "laranja"],
-    ["grape", "uva"],
-    ["watermelon", "melancia"],
-    ["strawberry", "morango"],
     ["pineapple", "abacaxi"],
     ["mango", "manga"],
     ["lemon", "limão"],
     ["lime", "lima"],
-    ["peach", "pêssego"],
-    ["plum", "ameixa"],
-    ["cherry", "cereja"],
-    ["coconut", "coco"],
+    ["melon", "melão"],
     ["papaya", "mamão"],
     ["avocado", "abacate"],
-    ["guava", "goiaba"],
-    ["passion fruit", "maracujá"],
-    ["kiwi", "kiwi"],
-    ["melon", "melão"],
-    ["fig", "figo"],
-    ["pomegranate", "romã"],
-    ["raspberry", "framboesa"],
-    ["blueberry", "mirtilo"],
-    ["blackberry", "amora"],
-    ["tangerine", "tangerina"],
-    ["apricot", "damasco"],
-    ["persimmon", "caqui"],
-    ["dragon fruit", "pitaya"],
-    ["lychee", "lichia"],
-    ["star fruit", "carambola"],
-    ["jackfruit", "jaca"],
-    ["soursop", "graviola"],
-    ["cantaloupe", "melão cantalupo"],
-    ["cranberry", "oxicoco"],
-    ["nectarine", "nectarina"],
-    ["mulberry", "amora"],
-    ["grapefruit", "toranja"],
-    ["tamarind", "tamarindo"]
+    ["kiwi", "kiwi"]
 ]
 
 cumprimentos = [
@@ -54,23 +25,9 @@ cumprimentos = [
     ["good evening", "boa noite"],
     ["good night", "boa noite"],
     ["how are you?", "como você está?"],
-    ["how's it going?", "como vão as coisas?"],
-    ["what's up?", "e aí?"],
     ["nice to meet you", "prazer em conhecer você"],
     ["welcome", "bem-vindo"],
-    ["long time no see", "quanto tempo!"],
-    ["how have you been?", "como você tem passado?"],
-    ["good to see you", "bom te ver"],
-    ["pleased to meet you", "prazer em conhecê-lo"],
-    ["how are things?", "como estão as coisas?"],
-    ["how's everything?", "como está tudo?"],
-    ["greetings", "saudações"],
-    ["what's new?", "o que há de novo?"],
-    ["yo", "e aí"],
-    ["hiya", "oi"],
-    ["sup", "beleza?"],
-    ["howdy", "olá"],
-    ["how are you doing?", "como você está?"]
+    ["good to see you", "bom te ver"]
 ]
 
 
